@@ -1,0 +1,10 @@
+{
+  "projectname": "dentist-enamel-fdi46",
+  "description": "Dentist enamel / 右下第一磨牙分层图谱",
+  "miniprogramRoot": "./",
+  "compileType": "miniprogram",
+  "setting": {
+    "es6": true,
+    "minified": true
+  }
+}

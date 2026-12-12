@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "pages/atlas/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#faf7ee",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Dentist enamel · 46",
+    "backgroundColor": "#faf7ee"
+  }
+}

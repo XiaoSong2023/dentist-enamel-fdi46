@@ -1,0 +1,21 @@
+<view class="page">
+ <view class="head"><view><text class="tooth">46</text> 右下第一磨牙</view><image class="signature" mode="aspectFit" src="/assets/signature.png"/></view>
+ <view class="row"><view xhs:for="{{modes}}" xhs:key="*this" data-key="mode" data-i="{{index}}" class="chip {{mode===index?'active':''}}" bindtap="change">{{item}}</view></view>
+ <view xhs:if="{{mode!==3}}">
+  <view class="stage" bindtouchstart="start" catchtouchmove="move">
+   <image xhs:if="{{mode!==0}}" class="model" src="{{cast}}" mode="aspectFit"/>
+   <image xhs:if="{{mode!==2}}" class="model" style="opacity:{{mode===0?1:opacity/100}}" src="{{body}}" mode="aspectFit"/>
+  </view>
+  <view class="row"><view class="action" bindtap="toggle">{{spin?'暂停':'自动环视'}}</view><text class="sub">左右滑动 · 24 角度</text></view>
+  <view class="row"><view xhs:for="{{angles}}" xhs:key="*this" data-key="view" data-i="{{index}}" class="chip small {{view===index?'active':''}}" bindtap="change">{{item}}</view></view>
+  <view class="row" xhs:if="{{mode===1}}"><text class="sub">牙体透明度 {{100-opacity}}%</text><slider class="slider" activeColor="#993f31" block-size="16" min="0" max="100" value="{{opacity}}" bindchange="fade" bindchanging="fade"/></view>
+ </view>
+ <view xhs:else>
+  <view class="axis">颊侧</view><view class="cut"><text>近中</text><image class="slice" src="{{cut}}" mode="aspectFit"/><text>远中</text></view>
+  <view class="axis">舌侧　·　Z {{height}} mm</view>
+  <view class="row"><view xhs:for="{{levels}}" xhs:key="*this" data-key="level" data-i="{{index}}" class="chip small {{level===index?'active':''}}" bindtap="change">{{item}}</view></view>
+ </view>
+ <view class="row types"><text>近中 2-1-2</text><text>远中</text><view xhs:for="{{variants}}" xhs:key="*this" data-key="variant" data-i="{{index}}" class="chip {{variant===index?'active':''}}" bindtap="change">{{item}}</view></view>
+ <view class="tip">{{tip}}</view><view class="sub">红色表示髓腔空间。图谱来自教学模型，个体解剖有差异。</view>
+ <view class="credit">Dentist enamel　·　FDI 46</view>
+</view>
