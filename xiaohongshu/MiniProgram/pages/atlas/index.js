@@ -30,6 +30,6 @@ Page({
  },
  start(e){this.stop();this.x=e.touches[0].clientX},
  move(e){const x=e.touches[0].clientX,d=x-this.x;if(Math.abs(d)>18){this.step(d<0?1:-1);this.x=x}},
- fade(e){this.setData({opacity:e.detail.value})},
+ fade(e){this.setData({opacity:100-e.detail.value})},
  onHide(){this.stop()},onUnload(){clearInterval(this.clock)}
 })

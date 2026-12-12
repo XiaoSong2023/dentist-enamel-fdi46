@@ -8,7 +8,7 @@
   </view>
   <view class="row"><view class="action" bindtap="toggle">{{spin?'暂停':'自动环视'}}</view><text class="sub">左右滑动 · 24 角度</text></view>
   <view class="row"><view xhs:for="{{angles}}" xhs:key="*this" data-key="view" data-i="{{index}}" class="chip small {{view===index?'active':''}}" bindtap="change">{{item}}</view></view>
-  <view class="row" xhs:if="{{mode===1}}"><text class="sub">牙体透明度 {{100-opacity}}%</text><slider class="slider" activeColor="#993f31" block-size="16" min="0" max="100" value="{{opacity}}" bindchange="fade" bindchanging="fade"/></view>
+  <view class="row" xhs:if="{{mode===1}}"><text class="sub">牙体透明度 {{100-opacity}}%</text><slider class="slider" activeColor="#993f31" block-size="16" min="0" max="100" value="{{100-opacity}}" bindchange="fade" bindchanging="fade"/></view>
  </view>
  <view xhs:else>
   <view class="axis">颊侧</view><view class="cut"><text>近中</text><image class="slice" src="{{cut}}" mode="aspectFit"/><text>远中</text></view>

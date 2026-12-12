@@ -212,5 +212,16 @@ with open(D/'endo.bin','wb') as out:
         planar(out,np.column_stack([X['rgb'],255*X['enamel'],255*X['occ'],255*np.clip(X['stain'],0,1)])[keep],'B')
         if out.tell()%4:out.write(bytes(4-out.tell()%4))
         planar(out,ix,'<i4')
+for scene in bpy.data.scenes:
+    scene['Author']='Dentist enamel'
+    scene.render.use_stamp_filename=False
+    scene.render.stamp_note_text='Dentist enamel'
+    for item in scene.objects:
+        if item.type=='MESH':item['Artist']='Dentist enamel'
+mark=bpy.data.images.load(str(D.parent/'images'/'signature.png'))
+mark.name='Dentist enamel  |  Signature'
+mark.use_fake_user=True
+mark.pack()
+mark.filepath='//../images/signature.png'
 bpy.ops.wm.save_as_mainfile(filepath=str(D.parent/'FDI46-Endo.blend'),compress=True)
 print('COMPLETE',SC.name,alternate.name,flush=True)
