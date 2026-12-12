@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.blend1
+*.npz
+*.bin
+*.log
+*.tmp
+frames/
+src/output/
+src/FDI46*.blend
+
