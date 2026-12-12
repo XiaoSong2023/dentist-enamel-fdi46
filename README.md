@@ -2,7 +2,7 @@
 
 # 右下第一恒磨牙 · FDI 46
 
-[**在线旋转与横切**](https://xiaosong2023.github.io/dentist-enamel-fdi46/)　 ·　[离线 HTML](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-HTML.zip)　 ·　[图解与文献](https://xiaosong2023.github.io/dentist-enamel-fdi46/docs/Dentist-enamel-FDI46.pdf)　 ·　[小红书版本](xiaohongshu/README.md)
+[**在线旋转与横切**](https://dentist-enamel-fdi46.netlify.app/)　 ·　[GitHub Pages 备用站](https://xiaosong2023.github.io/dentist-enamel-fdi46/)　 ·　[离线 HTML](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-HTML.zip)　 ·　[图解与文献](https://xiaosong2023.github.io/dentist-enamel-fdi46/docs/Dentist-enamel-FDI46.pdf)　 ·　[小红书版本](xiaohongshu/README.md)
 
 从五个牙尖沿髓角进入髓室，沿近中根追踪两条主根管怎样汇合、再分开。远中根提供两种构型，可在相同高度逐层比较。
 
@@ -27,7 +27,7 @@
 | 内容 | 文件与说明 |
 | --- | --- |
 | 46 秒完整 Blender 界面录制 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-Blender-46s.mp4)　2560 × 1494，30 fps，保留工具栏和时间轴 |
-| 3 分 02 秒图文讲解 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-FDI46.mp4)　先看一圈动画，00:46 进入建模说明，02:26 开始列出文献。两版均为无声视频 |
+| 60 秒建模短片 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-FDI46.mp4)　[Netlify 观看](https://dentist-enamel-fdi46.netlify.app/downloads/Dentist-enamel-FDI46.mp4)　完整录屏后，00:46 快速展示五组建模要点，00:53 列出 12 条参考文献。两版均为无声视频 |
 | 制作依据 | [13 页图解](https://xiaosong2023.github.io/dentist-enamel-fdi46/docs/atlas.html)　·　[逐项测量、颜色、光学与参考文献](docs/measurements.md) |
 | Blender 5.1 | [外形工程](models/FDI46-Matte.blend)　·　[带髓腔和内壁的双场景工程](models/FDI46-Endo.blend) |
 | 小红书小工具 | [实时 3D 包](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/FDI46-XHS-MiniTool.zip)　·　[手机浏览器预览](https://xiaosong2023.github.io/dentist-enamel-fdi46/xiaohongshu/MiniTool/) |
