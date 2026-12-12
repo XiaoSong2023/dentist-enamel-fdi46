@@ -19,7 +19,7 @@ let page=src('endo.tpl').replace(/\{\{([A-Za-z]+)\}\}/g,(_,name)=>{
  return icons[name];
 });
 page=page.replace(/<div class="signature">.*?<\/div>/,'').replace(' · Dentist enamel</title>','</title>');
-let code=src('endoview.js');
+let code=read(path.join(__dirname,'viewer.js'));
 let readModel=read(path.join(__dirname,'loader.js'));
 code="import {LocalRenderer} from './local-render.js';\n"+code.slice(0,code.indexOf('function geometry()'))+readModel+'\n'+code.slice(code.indexOf('function material('));
 code=code.replace("new T.WebGLRenderer(","new LocalRenderer(").replace("i+=3*107","i+=3*9").replace("pixelRatio,2","pixelRatio,1.8");
@@ -35,7 +35,7 @@ const resolveMap={
 if(capture)code=code.replace(" thumbs();resize();",read(path.join(__dirname,'capture.js'))+"\n thumbs();resize();");
 const opts={
  stdin:{contents:code,resolveDir:__dirname,loader:'js',sourcefile:'viewer.js'},
- nodePaths:[base],platform:'browser',format:'iife',target:'chrome61',bundle:true,write:false,minify:true,legalComments:'inline',
+ nodePaths:[base],platform:'browser',format:'iife',target:['es2017','chrome61'],bundle:true,write:false,minify:true,legalComments:'inline',
  define:{'process.env.NODE_ENV':'"production"'}
 };
 for(const [k,v] of Object.entries(resolveMap)){
@@ -57,12 +57,13 @@ page=page.replace(/<ul><li><a href="https:[\s\S]*?<\/ul>/,refs)
  .replace('<i class="div"></i>\n<button id="help"','<button id="help"')
  .replace('<button id="full"', '<button hidden id="full"')
  .replace('<meta name="viewport"', '<meta name="viewport"')
- .replace(/<script id="data"[\s\S]*?<\/body>/,read(path.join(__dirname,'fallback.html'))+'\n<script src="./atlas.js"></script>\n<script src="./data.js"></script>\n<script src="./app.js"></script>\n</body>')
+ .replace(/<script id="data"[\s\S]*?<\/body>/,read(path.join(__dirname,'fallback.html'))+'\n<script src="./host.js"></script>\n<script src="./atlas.js"></script>\n<script src="./data.js"></script>\n<script src="./app.js"></script>\n</body>')
  .replace('</style>',read(path.join(__dirname,'mobile.css'))+'\n</style>')
  .replace('lang="en"','lang="zh-CN"')
  .replace('"Songti SC","STSong",','');
 if(page.includes('__DATA__')||page.includes('__SCRIPT__'))throw Error('placeholder');
 write('index.html',page);
+write('host.js',read(path.join(__dirname,'host.js')));
 write('atlas.js',read(path.join(__dirname,'fallback.js')));
 fs.copyFileSync(path.join(root,'../images/signature.png'),path.join(dir,'signature.png'));
 console.log('HTML',page.length,'script bytes',built.length);

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light"><link rel="icon" href="data:,">
-<title>Dentist enamel · 46 · 右下第一磨牙 | 髓腔与根管解剖</title>
+<title>Dentist enamel · 46 · 右下第一磨牙 | 髓腔与根管解剖</title><meta name="author" content="Dentist enamel">
 <style>
 *{box-sizing:border-box} :root{--accent:#973f32;--fg:#302a25;--muted:#786d60;--line:#5636202b;--edge:clamp(20px,3.8vw,72px);--font:"Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
 html,body{height:100%;margin:0;overscroll-behavior:none;overflow:hidden;font-family:var(--font);color:var(--fg);font-size:14px;background:#f9f6ec}
@@ -219,6 +219,11 @@ body.detail #layers:not(.folded){background:#fffbf1f2;box-shadow:0 0 0 14px #fff
 }
 @media(max-width:425px){.tools button,.tools button.icon{width:32px;padding:0 4px}.tools .div{display:none}.tools svg{width:19px}}
 @media(max-width:365px){#full{display:none}#section-tools{font-size:12px}#types button{padding-inline:5px}}
+.signature{margin:0 auto 0 25px;border-left:1px solid var(--line);padding-left:24px}.signature img{display:block;width:clamp(150px,13vw,206px);height:auto}
+@media(max-width:1100px){.subtitle{display:none}.signature{position:absolute;border:0;left:62px;bottom:15px;margin:0;padding:0}.signature img{width:125px}.brand{align-items:flex-start}h1{font-size:18px}}
+@media(max-width:740px){h1{font-size:16px}.signature{bottom:4px;left:49px}.signature img{width:103px}.brand{padding-bottom:3px}}
+@media(max-height:700px) and (min-width:741px) and (max-width:1100px){.signature{bottom:6px}}
+@media(max-height:550px) and (orientation:landscape){.signature{display:none}}
 .byline{width:128px;height:auto;display:block;margin:4px 0 0}
 #atlas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:999;background:#faf7ee;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:22px;overflow:auto}
 .fallbackhead{width:100%;max-width:560px;display:flex;justify-content:space-between;align-items:center}
@@ -235,6 +240,25 @@ body.detail #layers:not(.folded){background:#fffbf1f2;box-shadow:0 0 0 14px #fff
 @supports not (width:min(5px,10px)){:root{--edge:14px}h1{font-size:18px}#section{width:90vw}#slice{height:60vw}#axial{width:90%}}
 #canvas,#labels,#seek{left:0;top:0}
 #full{display:none!important}
+html {--frame-top:var(--safe-area-inset-top,0px);--frame-bottom:var(--safe-area-inset-bottom,0px)}
+@supports (padding:env(safe-area-inset-top)){
+ html{--frame-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--frame-bottom:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}
+}
+header{padding-top:calc(10px + var(--host-top,var(--frame-top,0px)))}
+footer{padding-bottom:calc(10px + var(--host-bottom,var(--frame-bottom,0px)))}
+#atlas{padding-top:calc(20px + var(--host-top,var(--frame-top,0px)));padding-bottom:calc(14px + var(--host-bottom,var(--frame-bottom,0px)))}
+#views{grid-gap:2px}
+#layers{min-width:0}#progress{min-width:0}button:focus{outline-color:#933f32}
+.no-gap .brand>*+*{margin-left:10px}.no-gap #player>*+*{margin-left:8px}.no-gap #caption p{margin-left:8px}
+@supports not (width:min(5px,10px)){
+ #loading,#error{top:32%;left:10%;width:80%;height:34%}
+ #locator,#slice{height:42vh} #side{max-height:100%}#section{padding:16px}
+ #views button{height:48px}#layers{width:205px}dialog{max-width:90vw}
+}
+@media (max-width:740px){#views button{height:64px}#slice{height:60vw;max-height:310px}#views img{max-height:38px}}
+@media (max-width:365px){.brand{gap:7px}.tools button{padding:0 6px}h1{font-size:15px}.byline{width:86px}#views button{font-size:10px}}
+@media (max-height:550px) and (orientation:landscape){#views button{height:38px}#views{grid-gap:1px}}
+
 </style>
 </head>
 <body>
@@ -297,7 +321,7 @@ body.detail #layers:not(.folded){background:#fffbf1f2;box-shadow:0 0 0 14px #fff
 </dialog>
 <dialog id="about"><button id="close" class="icon" aria-label="关闭"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 256 256" aria-hidden="true"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg></button>
 <h2>右下第一恒磨牙</h2><p>解剖模型与设计　Dentist enamel</p>
-<p>FDI 46　·　牙体与髓腔解剖教学模型</p>
+<p>Dentist enamel　·　FDI 46　·　牙体与髓腔解剖教学模型</p>
 <p>冠高 7.5 mm，近远中径 11.0 mm，颊舌径 10.5 mm，近中根长约 14.0 mm。咬合面预设视角中，上方为颊侧，左方为近中。</p>
 <p>模型展示一种常见的五尖双根形态。窝沟色调为仿真设定。根尖示意为近中根两孔、远中根一孔。可在根尖孔视角分别放大观察。红色代表髓室与根管空间。近中根两条主根管汇合后再分开，管间有峡部和交通支。远中根可对比一分二再汇合（1-2-1）和二合一（2-1）。这里选择了复杂变异的组合，个体形态会有差异。模型未使用患者影像，不能用于临床诊断或治疗设计。</p>
 <p>拖动旋转，滚轮缩放，按住右键或 Shift 拖动平移。触屏可双指缩放和平移。双击复位，空格播放或暂停，数字键 1–8 切换视角。</p>
@@ -312,6 +336,7 @@ body.detail #layers:not(.folded){background:#fffbf1f2;box-shadow:0 0 0 14px #fff
 <div id="fbvariant">远中根 <button>1-2-1</button><button>2-1</button></div>
 <div id="fbmove"><button id="prev">上一个角度</button><button id="fbplay">自动环视</button><button id="next">下一个角度</button></div></div>
 <p class="fbnotice">红色表示髓腔。解剖教学示意，个体形态有差异。</p></div>
+<script src="./host.js"></script>
 <script src="./atlas.js"></script>
 <script src="./data.js"></script>
 <script src="./app.js"></script>

@@ -66,7 +66,7 @@ function model(index,target){
 }
 async function run(){
  await S.ready;
- model(0,86000);model(1,37000);model(2,37000);
+ model(0,30400);model(1,18300);model(2,18300);
  const all=Buffer.concat(chunks),tiny=zlib.gzipSync(all,{level:9});
  fs.writeFileSync(path.join(out,'mesh.gz'),tiny);
  console.log('Reduced binary',all.length,tiny.length)

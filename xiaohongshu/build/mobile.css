@@ -14,3 +14,21 @@
 @supports not (width:min(5px,10px)){:root{--edge:14px}h1{font-size:18px}#section{width:90vw}#slice{height:60vw}#axial{width:90%}}
 #canvas,#labels,#seek{left:0;top:0}
 #full{display:none!important}
+html {--frame-top:var(--safe-area-inset-top,0px);--frame-bottom:var(--safe-area-inset-bottom,0px)}
+@supports (padding:env(safe-area-inset-top)){
+ html{--frame-top:var(--safe-area-inset-top,env(safe-area-inset-top,0px));--frame-bottom:var(--safe-area-inset-bottom,env(safe-area-inset-bottom,0px))}
+}
+header{padding-top:calc(10px + var(--host-top,var(--frame-top,0px)))}
+footer{padding-bottom:calc(10px + var(--host-bottom,var(--frame-bottom,0px)))}
+#atlas{padding-top:calc(20px + var(--host-top,var(--frame-top,0px)));padding-bottom:calc(14px + var(--host-bottom,var(--frame-bottom,0px)))}
+#views{grid-gap:2px}
+#layers{min-width:0}#progress{min-width:0}button:focus{outline-color:#933f32}
+.no-gap .brand>*+*{margin-left:10px}.no-gap #player>*+*{margin-left:8px}.no-gap #caption p{margin-left:8px}
+@supports not (width:min(5px,10px)){
+ #loading,#error{top:32%;left:10%;width:80%;height:34%}
+ #locator,#slice{height:42vh} #side{max-height:100%}#section{padding:16px}
+ #views button{height:48px}#layers{width:205px}dialog{max-width:90vw}
+}
+@media (max-width:740px){#views button{height:64px}#slice{height:60vw;max-height:310px}#views img{max-height:38px}}
+@media (max-width:365px){.brand{gap:7px}.tools button{padding:0 6px}h1{font-size:15px}.byline{width:86px}#views button{font-size:10px}}
+@media (max-height:550px) and (orientation:landscape){#views button{height:38px}#views{grid-gap:1px}}

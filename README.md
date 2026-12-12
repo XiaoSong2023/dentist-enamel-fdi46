@@ -27,7 +27,7 @@
 | 内容 | 文件与说明 |
 | --- | --- |
 | 46 秒完整 Blender 界面录制 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-Blender-46s.mp4)　2560 × 1494，30 fps，保留工具栏和时间轴 |
-| 60 秒建模短片 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-FDI46.mp4)　[Netlify 观看](https://dentist-enamel-fdi46.netlify.app/downloads/Dentist-enamel-FDI46.mp4)　完整录屏后，00:46 快速展示五组建模要点，00:53 列出 12 条参考文献。两版均为无声视频 |
+| 60 秒建模短片 · 配乐版 | [观看 MP4](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/Dentist-enamel-FDI46.mp4)　[Netlify 观看](https://dentist-enamel-fdi46.netlify.app/downloads/Dentist-enamel-FDI46.mp4)　完整录屏后，00:46 快速展示五组建模要点，00:53 列出 12 条参考文献。60 秒版配有原创音乐《折光》，46 秒版保留无声录屏 |
 | 制作依据 | [13 页图解](https://xiaosong2023.github.io/dentist-enamel-fdi46/docs/atlas.html)　·　[逐项测量、颜色、光学与参考文献](docs/measurements.md) |
 | Blender 5.1 | [外形工程](models/FDI46-Matte.blend)　·　[带髓腔和内壁的双场景工程](models/FDI46-Endo.blend) |
 | 小红书小工具 | [实时 3D 包](https://xiaosong2023.github.io/dentist-enamel-fdi46/downloads/FDI46-XHS-MiniTool.zip)　·　[手机浏览器预览](https://xiaosong2023.github.io/dentist-enamel-fdi46/xiaohongshu/MiniTool/) |
